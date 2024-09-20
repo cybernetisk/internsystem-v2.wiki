@@ -11,14 +11,8 @@ This is more or less the tools used to create the website.
 
 ## Explore documentation for
 
-[Frontend]()
-
-[CMS]()
-
-[Authentication]()
+[CMS](/cybernetisk/internsystem-v2/wiki/Content-Management-System)
 
 [Database](/cybernetisk/internsystem-v2/wiki/Database-Structure)
-
-[Deployment]()
 
 <br>
