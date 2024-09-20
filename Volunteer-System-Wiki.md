@@ -1,4 +1,4 @@
-# Welcome to the Volunteer System Wiki!
+# Overview
 The documentation for the volunteer system is under development.
 
 If you cannot find what you are looking for, please contact easvebak@cyb.no
