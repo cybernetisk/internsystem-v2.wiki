@@ -1,9 +1,9 @@
-## Overview
+# Overview
 The volunteer system uses [MySQL](https://www.mysql.com) for the database, and [Prisma.io](https://www.prisma.io/docs/getting-started) for the ORM.
 
 <br>
 
-### Primary Tables 
+## Primary Tables 
 | title | in-use | description |
 |--|--|--|
 | User | x | Store user data |
@@ -19,5 +19,5 @@ The volunteer system uses [MySQL](https://www.mysql.com) for the database, and [
 
 <br>
 
-### Primary tables as ER-diagram
+## Primary tables as ER-diagram
 <img src="https://github.com/user-attachments/assets/6a1ce05b-59d5-4166-b469-cb3c7e96283e" alt="main db tables" width=500/>
