@@ -11,6 +11,8 @@ If you cannot find what you are looking for, please contact easvebak@cyb.no
 
 [Database](/cybernetisk/internsystem-v2/wiki/Database-Structure)
 
+[Design sketches](/cybernetisk/internsystem-v2/wiki/Website-sketches)
+
 <br>
 
 ## Quick overview
