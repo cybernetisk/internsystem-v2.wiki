@@ -3,7 +3,7 @@ The volunteer system uses [Sanity.io](https://www.sanity.io) as the content mana
 
 The content on cyb.no is editable through Sanity Studio.
 
-Contact easvebak@uio.no to request access.
+Contact it-sjef@cyb.no to request access.
 
 <br>
 
