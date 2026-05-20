@@ -3,7 +3,7 @@
 
 ## Looking for help
 
-Unfortunately, the IT-group does not have anyone who is adept with Figma (yet). If you have experience and would like to help setting up our sketches to be easier to use, contact easvebak@cyb.no or Eric Svebakk at slack.cyb.no
+Unfortunately, the IT-group does not have anyone who is adept with Figma (yet). If you have experience and would like to help setting up our sketches to be easier to use, contact it-sjef@cyb.no or Philip Knudsen at slack.cyb.no
 
 ## Designs
 
