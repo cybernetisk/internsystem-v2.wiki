@@ -1,7 +1,7 @@
 # Overview
 The documentation for the volunteer system is under development.
 
-If you cannot find what you are looking for, please contact easvebak@cyb.no
+If you cannot find what you are looking for, please contact it-sjef@cyb.no
 
 <br>
 
